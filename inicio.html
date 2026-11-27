@@ -86,9 +86,6 @@
 .fcini .fcini__servicio h3{margin:0;color:var(--fc-texto);font-family:"FC Glacial",sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
 .fcini .fcini__servicio p{color:var(--fc-texto);font-size:.85rem;line-height:1.65;flex:1}
 .fcini .fcini__meta{color:var(--fc-gris)!important;font-size:.76rem!important;flex:0 0 auto!important}
-.fcini .fcini__tambien{display:grid;grid-template-columns:1fr;gap:.6rem;margin-top:1.75rem;padding:1.25rem 1.4rem;border-radius:16px;background:var(--fc-celeste-claro)}
-.fcini .fcini__tambien a{display:flex;justify-content:space-between;gap:1rem;color:var(--fc-texto);font-size:.86rem}
-.fcini .fcini__tambien a span:last-child{color:var(--fc-verde);font-family:"FC Glacial",sans-serif;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 
 /* EQUIPO */
 .fcini .fcini__persona{display:flex;flex-direction:column;align-items:center;padding:1.75rem 1.5rem;border:1px solid var(--fc-verde);border-radius:20px;background:#fff;text-align:center}
@@ -124,15 +121,41 @@
 .fcini .fcini__form textarea{min-height:96px;resize:vertical}
 .fcini .fcini__form small{color:var(--fc-gris);font-size:.76rem}
 
-/* PROFESIONALES + INSTAGRAM */
-.fcini .fcini__franja{display:flex;flex-direction:column;gap:1rem;align-items:flex-start;padding:1.5rem;border:1px dashed var(--fc-verde);border-radius:16px}
-.fcini .fcini__final{background:var(--fc-verde);color:#fff;text-align:center}
-.fcini .fcini__final h2.fcini__titulo{color:#fff}
-.fcini .fcini__final p{max-width:520px;margin:0 auto 1.5rem;color:#fff}
+/* PROFESIONALES */
 
 /* WHATSAPP FLOTANTE */
 .fcini .fcini__flotante{position:fixed;right:20px;bottom:20px;z-index:500;display:flex;width:56px;height:56px;align-items:center;justify-content:center;border-radius:50%;background:#25D366;box-shadow:0 4px 20px rgba(37,211,102,.35);opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease}
 .fcini .fcini__flotante--visible{opacity:1;pointer-events:auto;transform:none}
+
+/* AJUSTES v2 */
+.fcini .fcini__boton--chico{min-height:42px;margin-top:.9rem;padding:10px 20px;font-size:.78rem}
+.fcini .fcini__boton--centro{display:flex;width:fit-content;margin:1.75rem auto 0}
+.fcini .fcini__subgrupo{margin-top:2.5rem}
+.fcini .fcini__servicio .fcini__boton{align-self:flex-start;margin-top:.4rem}
+.fcini .fcini__hace{margin:.1rem 0 .6rem!important;color:var(--fc-verde)!important;font-family:"FC Glacial",sans-serif;font-size:.8rem!important;font-weight:700;letter-spacing:.03em;line-height:1.5}
+.fcini .fcini__google{display:flex;align-items:center;gap:.5rem;margin:-.4rem 0 .5rem;color:var(--fc-texto);font-size:.86rem}
+.fcini .fcini__google strong{font-size:1rem}
+.fcini .fcini__resena{display:flex;flex-direction:column;gap:.5rem}
+.fcini .fcini__resena-cab{display:flex;align-items:center;gap:.7rem}
+.fcini .fcini__resena-cab .fcini__g{margin-left:auto;flex:0 0 auto}
+.fcini .fcini__inicial{display:flex;width:40px;height:40px;flex:0 0 auto;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-family:"FC Glacial",sans-serif;font-weight:700}
+.fcini .fcini__resena-nombre{color:#1a73e8;font-weight:600;font-size:.86rem!important;line-height:1.3}
+.fcini .fcini__resena-meta{color:var(--fc-gris);font-size:.72rem!important;line-height:1.3}
+.fcini p.fcini__estrellas{color:#FBBC05;font-size:.95rem}
+.fcini p.fcini__estrellas span{margin-left:.4rem;color:var(--fc-gris);font-size:.74rem}
+.fcini .fcini__ig{display:flex;align-items:center;gap:.9rem;max-width:620px;margin-top:1.5rem;padding:1rem 1.25rem;border:1px solid var(--fc-celeste);border-radius:16px;background:#fff;color:var(--fc-texto)}
+.fcini .fcini__ig img{width:52px;height:52px;flex:0 0 auto;border:2px solid var(--fc-rosa);border-radius:50%;object-fit:cover;object-position:center 20%}
+.fcini .fcini__ig-texto{flex:1;font-size:.82rem;line-height:1.5}
+.fcini .fcini__ig-boton{flex:0 0 auto;padding:8px 16px;border-radius:20px;background:var(--fc-rosa);color:#fff;font-family:"FC Glacial",sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.fcini .fcini__profesionales{background:var(--fc-verde);color:#fff}
+.fcini .fcini__profesionales h2.fcini__titulo{color:#fff}
+.fcini .fcini__profesionales .fcini__manuscrita{color:var(--fc-celeste)}
+.fcini .fcini__etiqueta--clara{color:var(--fc-celeste)}
+.fcini .fcini__prof-tarjeta{display:flex;flex-direction:column;gap:1.25rem;padding:1.5rem;border:1px solid rgba(255,255,255,.35);border-radius:18px;background:rgba(255,255,255,.08)}
+.fcini .fcini__prof-tarjeta p{color:#fff;font-size:.92rem}
+.fcini .fcini__prof-tarjeta .fcini__meta{margin-top:.5rem;color:var(--fc-celeste)!important}
+@media(min-width:640px){.fcini .fcini__rejilla.fcini__rejilla--cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}.fcini .fcini__prof-tarjeta{flex-direction:row;align-items:center;justify-content:space-between;padding:2rem}}
+@media(max-width:420px){.fcini .fcini__ig{flex-wrap:wrap}.fcini .fcini__ig-boton{margin-left:auto}}
 
 .fcini :focus-visible{outline:3px solid var(--fc-rosa);outline-offset:3px}
 
@@ -141,13 +164,11 @@
   .fcini .fcini__temas{grid-template-columns:repeat(2,minmax(0,1fr))}
   .fcini .fcini__res-lista{grid-template-columns:repeat(2,minmax(0,1fr))}
   .fcini .fcini__selector,.fcini .fcini__form{padding:2rem}
-  .fcini .fcini__franja{flex-direction:row;align-items:center;justify-content:space-between}
 }
 @media(min-width:960px){
   .fcini .fcini__bloque{padding:5rem 4rem}
   .fcini .fcini__rejilla{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .fcini .fcini__tambien{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}
-}
+  }
 @media(prefers-reduced-motion:reduce){
   .fcini *{transition:none!important}
 }
@@ -170,7 +191,7 @@
       <a class="fcini__boton fcini__boton--claro" href="https://calendar.app.google/KbiSYzw86WjXakGR8">Reservar consulta de orientación</a>
       <a class="fcini__boton fcini__boton--fantasma" href="#fcini-selector">No sé qué necesito</a>
     </div>
-    <p class="fcini__hero-dato">Online para todo el país · Evaluación neurocognitiva presencial en Villa Devoto y Avellaneda</p>
+    <p class="fcini__hero-dato">Online para todo el país · Evaluación presencial en CABA y Zona Sur</p>
   </section>
 
   <!-- 2. SOBRE MÍ (CORTO) -->
@@ -179,12 +200,11 @@
       <p class="fcini__etiqueta">Quién soy</p>
       <h2 class="fcini__titulo">Hola, soy <span class="fcini__manuscrita">Flor</span></h2>
       <p class="fcini__intro">
-        Soy psicóloga especializada en Neuropsicología Clínica en adultos. Hace más de 8 años trabajo en evaluación y diagnóstico de TDAH y autismo, rehabilitación cognitiva y psicoterapia, con herramientas basadas en evidencia y una escucha que respeta tu historia y tus tiempos.
+        Soy psicóloga especialista en Neuropsicología Clínica en adultos. Hace más de 8 años trabajo en evaluación y diagnóstico de TDAH y autismo, rehabilitación cognitiva y psicoterapia, con herramientas basadas en evidencia y una escucha que respeta tu historia y tus tiempos.
       </p>
       <div class="fcini__pildoras">
         <span class="fcini__pildora">Psicología · UBA</span>
         <span class="fcini__pildora">Neuropsicología clínica · UBA</span>
-        <span class="fcini__pildora">INECO · INBA</span>
         <span class="fcini__pildora">TCC · DBT · ACT</span>
       </div>
       <a class="fcini__enlace" href="https://florenciacruz.com/page/quien-soy">Conocé mi recorrido →</a>
@@ -225,7 +245,6 @@
           <div class="fcini__res-acciones">
             <a class="fcini__boton fcini__boton--verde" data-fcini-wa-res href="https://wa.me/5491123902485" target="_blank" rel="noopener">Consultar por WhatsApp</a>
           </div>
-          <p class="fcini__nota">Se abre WhatsApp con lo que marcaste ya escrito. Lo revisás antes de enviarlo.</p>
         </div>
       </div>
     </div>
@@ -242,26 +261,48 @@
           <h3>Evaluación diagnóstica de TDAH y autismo</h3>
           <p>Para entender si lo que te pasa puede estar relacionado con TDAH, autismo u otras condiciones. Empieza con una consulta de orientación y termina con informe y devolución.</p>
           <p class="fcini__meta">5 a 6 encuentros · aprox. un mes y medio · online o presencial</p>
-          <a class="fcini__boton" href="https://florenciacruz.com/page/evaluacion-diagnostica">Ver cómo es</a>
+          <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/evaluacion-diagnostica">Conocé la evaluación →</a>
         </article>
         <article class="fcini__servicio">
           <h3>Entrenamiento ejecutivo</h3>
           <p>Herramientas concretas para organizarte, planificar, manejar el tiempo y empezar y terminar tareas. No es psicoterapia: es un espacio práctico, con objetivos.</p>
           <p class="fcini__meta">Aprox. 10 sesiones · online · con o sin diagnóstico</p>
-          <a class="fcini__boton" href="https://florenciacruz.com/page/entrenamiento-ejecutivo">Ver cómo es</a>
+          <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/entrenamiento-ejecutivo">Conocé el entrenamiento →</a>
         </article>
         <article class="fcini__servicio">
           <h3>Psicoterapia</h3>
           <p>Un espacio para trabajar lo emocional: ansiedad, regulación emocional, autoexigencia o lo que se mueve después de un diagnóstico.</p>
-          <p class="fcini__meta">TCC · DBT · ACT · online · semanal</p>
-          <a class="fcini__boton" href="https://florenciacruz.com/page/psicoterapia">Ver cómo es</a>
+          <p class="fcini__meta">TCC · DBT · ACT · online</p>
+          <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/psicoterapia">Conocé la psicoterapia →</a>
         </article>
       </div>
-      <div class="fcini__tambien">
-        <a href="https://florenciacruz.com/page/evaluacion-neurocognitiva"><span>Evaluación neurocognitiva (memoria, atención, CI, CUD)</span><span>Ver →</span></a>
-        <a href="https://florenciacruz.com/page/curso-comprender-y-regular-tus-emociones"><span>Curso grabado: comprender y regular tus emociones</span><span>Ver →</span></a>
-        <a data-fcini-wa="Hola Flor, vi tu web y me interesa la estimulación cognitiva." href="https://wa.me/5491123902485" target="_blank" rel="noopener"><span>Estimulación cognitiva</span><span>Consultar →</span></a>
-        <a href="https://florenciacruz.com/c/descargables"><span>Guías y recursos descargables</span><span>Ver →</span></a>
+
+      <p class="fcini__res-grupo fcini__subgrupo">Otros servicios y recursos</p>
+      <div class="fcini__rejilla fcini__rejilla--cuatro">
+        <article class="fcini__servicio">
+          <h3>Evaluación neurocognitiva</h3>
+          <p>Para evaluar memoria, atención, funciones ejecutivas o CI (también para CUD y licencia de conducir), con informe neuropsicológico.</p>
+          <p class="fcini__meta">Presencial en CABA y Zona Sur · online si el motivo lo amerita</p>
+          <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/evaluacion-neurocognitiva">Conocé la evaluación →</a>
+        </article>
+        <article class="fcini__servicio">
+          <h3>Estimulación y rehabilitación cognitiva</h3>
+          <p>Programa con ejercicios personalizados para personas con deterioro cognitivo leve o que buscan mantener activas sus funciones mentales.</p>
+          <p class="fcini__meta">Online · a coordinar</p>
+          <a class="fcini__boton fcini__boton--verde" data-fcini-wa="Hola Flor, vi tu web y me interesa la estimulación cognitiva." href="https://wa.me/5491123902485" target="_blank" rel="noopener">Consultar →</a>
+        </article>
+        <article class="fcini__servicio">
+          <h3>Curso: comprender y regular tus emociones</h3>
+          <p>Curso grabado con herramientas de la Terapia Dialéctico-Conductual (DBT). Complementa un proceso, no lo reemplaza.</p>
+          <p class="fcini__meta">5 módulos en video · 4 herramientas prácticas</p>
+          <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/curso-comprender-y-regular-tus-emociones">Conocé el curso →</a>
+        </article>
+        <article class="fcini__servicio">
+          <h3>Guías y recursos descargables</h3>
+          <p>Material psicoeducativo escrito desde la práctica clínica, para entender mejor lo que te pasa o acompañar a alguien cercano.</p>
+          <p class="fcini__meta">Gratuitas y pagas</p>
+          <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/c/descargables">Ver las guías →</a>
+        </article>
       </div>
     </div>
   </section>
@@ -274,24 +315,27 @@
       <div class="fcini__rejilla">
         <article class="fcini__persona">
           <img class="fcini__avatar" loading="lazy" src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="Lic. Florencia Cruz">
-          <span class="fcini__zona">Dirección · Evaluación diagnóstica</span>
+          <span class="fcini__zona">Dirección</span>
+          <p class="fcini__hace">Evaluación diagnóstica · Evaluación neurocognitiva · Psicoterapia</p>
           <h3>Lic. Florencia Cruz</h3>
           <p>MN 68840</p>
-          <p>Neuropsicóloga y psicoterapeuta<br>Especializada en Neuropsicología Clínica (UBA)</p>
+          <p>Neuropsicóloga y psicoterapeuta<br>Especialista en Neuropsicología Clínica (UBA)</p>
         </article>
         <article class="fcini__persona">
           <img class="fcini__avatar" loading="lazy" src="https://5v5uhz4w7w.ucarecd.net/d8c65c2c-852d-45a1-a418-162087778436/Natifoto.png" alt="Lic. Natalia Alberto" style="object-position:center top">
-          <span class="fcini__zona">Psicoterapia · Entrenamiento ejecutivo</span>
+          <span class="fcini__zona">Neuropsicóloga</span>
+          <p class="fcini__hace">Psicoterapia · Entrenamiento ejecutivo</p>
           <h3>Lic. Natalia Alberto</h3>
           <p>MN 77584</p>
           <p>Neuropsicóloga y psicoterapeuta<br>TCC · DBT · EMDR</p>
         </article>
         <article class="fcini__persona">
           <img class="fcini__avatar" loading="lazy" src="https://5v5uhz4w7w.ucarecd.net/e56a07de-3111-4b3e-9cb6-980fa6b7f15a/WhatsAppImage20260206at105942AM.jpeg" alt="Lic. Camila Diven" style="object-position:center 12%">
-          <span class="fcini__zona">Evaluación neurocognitiva · Avellaneda</span>
+          <span class="fcini__zona">Neuropsicóloga</span>
+          <p class="fcini__hace">Evaluaciones neurocognitivas · Estimulación y rehabilitación cognitiva · Entrenamiento ejecutivo</p>
           <h3>Lic. Camila Diven</h3>
           <p>MN 72967 · MP 63190</p>
-          <p>Neuropsicóloga y psicoterapeuta<br>Especializada en Neuropsicología Clínica (UBA)</p>
+          <p>Neuropsicóloga y psicoterapeuta<br>Especialista en Neuropsicología Clínica (UBA)</p>
         </article>
       </div>
       <div class="fcini__aviso">
@@ -300,28 +344,42 @@
     </div>
   </section>
 
-  <!-- 6. RESEÑAS -->
+  <!-- 6. TESTIMONIOS -->
   <section class="fcini__bloque">
     <div class="fcini__interior">
-      <p class="fcini__etiqueta">Reseñas de Google</p>
+      <p class="fcini__etiqueta">Testimonios</p>
       <h2 class="fcini__titulo">Lo que cuentan <span class="fcini__manuscrita">quienes pasaron por acá</span></h2>
+      <div class="fcini__google"><svg class="fcini__g" width="18" height="18" viewBox="0 0 24 24" aria-label="Google"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg><span>Reseñas publicadas en Google</span></div>
       <div class="fcini__rejilla">
         <article class="fcini__resena">
-          <div class="fcini__estrellas" aria-label="5 estrellas">★★★★★</div>
-          <p>Hice una evaluación diagnóstica con ella y el proceso fue muy claro y la comunicación muy amena. Todo el proceso fue virtual ya que vivo en otra provincia y no hubo inconvenientes.</p>
-          <p class="fcini__resena-autor">Ruth I. D.</p>
+          <div class="fcini__resena-cab">
+            <span class="fcini__inicial" style="background:#C62828">R</span>
+            <div><p class="fcini__resena-nombre">Ruth I. D.</p><p class="fcini__resena-meta">2 opiniones</p></div>
+            <svg class="fcini__g" width="18" height="18" viewBox="0 0 24 24" aria-label="Google"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          </div>
+          <p class="fcini__estrellas" aria-label="5 estrellas">★★★★★ <span>Hace 8 semanas</span></p>
+          <p>Excelente profesional. Hice una evaluación diagnóstica con ella y el proceso fue muy claro y la comunicación muy amena. Todo el proceso fue virtual ya que vivo en otra provincia y no hubo inconvenientes. Estoy muy contenta con su atención.</p>
         </article>
         <article class="fcini__resena">
-          <div class="fcini__estrellas" aria-label="5 estrellas">★★★★★</div>
-          <p>Me hice una evaluación de TDAH con Flor y estoy muy contento con la experiencia. Se toma su trabajo muy en serio y con mucho detalle. Aprendí muchísimo sobre mí mismo.</p>
-          <p class="fcini__resena-autor">Nicolas B.</p>
+          <div class="fcini__resena-cab">
+            <span class="fcini__inicial" style="background:#2E7D32">N</span>
+            <div><p class="fcini__resena-nombre">Nicolas B.</p><p class="fcini__resena-meta">Local Guide · 21 opiniones</p></div>
+            <svg class="fcini__g" width="18" height="18" viewBox="0 0 24 24" aria-label="Google"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          </div>
+          <p class="fcini__estrellas" aria-label="5 estrellas">★★★★★ <span>Hace 35 semanas</span></p>
+          <p>Me hice una evaluación de TDAH con Flor y estoy muy contento con la experiencia. Se nota que Florencia es una excelente profesional y se toma su trabajo muy en serio y con mucho detalle. Aprendí muchísimo sobre mí mismo. La super recomiendo.</p>
         </article>
         <article class="fcini__resena">
-          <div class="fcini__estrellas" aria-label="5 estrellas">★★★★★</div>
-          <p>Súper prácticas las herramientas que me dio en las consultas para aplicar en mis días. Terminé contenta con nuestro tratamiento.</p>
-          <p class="fcini__resena-autor">Lucila C.</p>
+          <div class="fcini__resena-cab">
+            <span class="fcini__inicial" style="background:#00838F">L</span>
+            <div><p class="fcini__resena-nombre">Lucila C.</p><p class="fcini__resena-meta">1 opinión</p></div>
+            <svg class="fcini__g" width="18" height="18" viewBox="0 0 24 24" aria-label="Google"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          </div>
+          <p class="fcini__estrellas" aria-label="5 estrellas">★★★★★ <span>Hace 52 semanas</span></p>
+          <p>Flor, excelente profesional, muy buena experiencia, súper prácticas las herramientas que me dio en las consultas para aplicar en mis días. Terminé contenta con nuestro tratamiento, sin dudas la vuelvo a elegir o recomendar a alguien que necesite 😊</p>
         </article>
       </div>
+      <a class="fcini__boton fcini__boton--verde fcini__boton--centro" href="https://www.google.com/search?q=Lic.+Florencia+Cruz+-+Neuropsicolog%C3%ADa+y+Psicoterapia" target="_blank" rel="noopener">Ver todas las reseñas en Google →</a>
     </div>
   </section>
 
@@ -337,7 +395,7 @@
           <summary><span class="fcini__burbuja-p">¿Necesito un diagnóstico o una derivación para consultar?</span></summary>
           <div class="fcini__respuesta">
             <img src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="">
-            <div class="fcini__burbuja-r">No. Podés escribirme aunque no sepas qué te pasa ni qué servicio necesitás. En el primer contacto te orientamos.</div>
+            <div class="fcini__burbuja-r">No. Podés escribirnos aunque no sepas qué te pasa ni qué servicio necesitás. Hacemos una entrevista de admisión para orientarte sobre el servicio o el acompañamiento que más te sirve.</div>
           </div>
         </details>
 
@@ -353,7 +411,7 @@
           <summary><span class="fcini__burbuja-p">¿Es online o presencial?</span></summary>
           <div class="fcini__respuesta">
             <img src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="">
-            <div class="fcini__burbuja-r">La evaluación diagnóstica, el entrenamiento ejecutivo y la psicoterapia son online, para todo el país y personas hispanohablantes que viven afuera. La evaluación neurocognitiva es presencial, en Villa Devoto (CABA) o en Avellaneda.</div>
+            <div class="fcini__burbuja-r">La evaluación diagnóstica, el entrenamiento ejecutivo y la psicoterapia son online, para todo el país y personas hispanohablantes que viven afuera. La evaluación neurocognitiva es presencial, en CABA y Zona Sur. Cuando el motivo de consulta lo amerita, se adapta para hacerla online: consultanos.</div>
           </div>
         </details>
 
@@ -385,7 +443,7 @@
           <summary><span class="fcini__burbuja-p">¿Tengo que hablar por teléfono para coordinar?</span></summary>
           <div class="fcini__respuesta">
             <img src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="">
-            <div class="fcini__burbuja-r">No. Todo se puede coordinar por escrito, por WhatsApp, a tu ritmo.</div>
+            <div class="fcini__burbuja-r">No. Todo se puede coordinar por escrito, por WhatsApp.</div>
           </div>
         </details>
 
@@ -413,6 +471,10 @@
         <div>
           <label for="fcini-nombre">Tu nombre</label>
           <input id="fcini-nombre" name="nombre" type="text" autocomplete="given-name" placeholder="Cómo te llamás" required>
+        </div>
+        <div>
+          <label for="fcini-email">Tu email</label>
+          <input id="fcini-email" name="email" type="email" autocomplete="email" placeholder="nombre@correo.com" required>
         </div>
         <div>
           <label for="fcini-interes">¿Qué te interesa?</label>
@@ -443,29 +505,28 @@
           <textarea id="fcini-mensaje" name="mensaje" placeholder="Contanos en pocas líneas qué te trae."></textarea>
         </div>
         <button class="fcini__boton fcini__boton--verde" type="submit">Enviar por WhatsApp</button>
-        <small>Se abre WhatsApp con el mensaje escrito. Lo revisás antes de enviarlo.</small>
       </form>
+      <a class="fcini__ig" href="https://www.instagram.com/lic.florenciacruz" target="_blank" rel="noopener">
+        <img src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="">
+        <span class="fcini__ig-texto"><strong>@lic.florenciacruz</strong><br>Contenido sobre TDAH, autismo y neurodivergencias en adultos</span>
+        <span class="fcini__ig-boton">Ver perfil</span>
+      </a>
     </div>
   </section>
 
   <!-- 9. PARA PROFESIONALES -->
-  <section class="fcini__bloque fcini__bloque--crema">
+  <section class="fcini__bloque fcini__profesionales">
     <div class="fcini__interior">
-      <div class="fcini__franja">
+      <p class="fcini__etiqueta fcini__etiqueta--clara">Para profesionales</p>
+      <h2 class="fcini__titulo">Supervisión en <span class="fcini__manuscrita">neuropsicología</span></h2>
+      <div class="fcini__prof-tarjeta">
         <div>
-          <p class="fcini__etiqueta">Para profesionales</p>
-          <p>Supervisión para quienes están dando sus primeros pasos en la práctica neuropsicológica.</p>
+          <p>Un espacio de acompañamiento y aprendizaje para profesionales que están dando sus primeros pasos en la práctica neuropsicológica: evaluación, diagnóstico diferencial e informes en adultos.</p>
+          <p class="fcini__meta">Con la Lic. Florencia Cruz · online</p>
         </div>
-        <a class="fcini__boton fcini__boton--verde" data-fcini-wa="Hola Flor, soy profesional y me interesa la supervisión en neuropsicología." href="https://wa.me/5491123902485" target="_blank" rel="noopener">Consultar</a>
+        <a class="fcini__boton fcini__boton--claro" data-fcini-wa="Hola Flor, soy profesional y me interesa la supervisión en neuropsicología." href="https://wa.me/5491123902485" target="_blank" rel="noopener">Consultar por la supervisión</a>
       </div>
     </div>
-  </section>
-
-  <!-- 10. CIERRE + INSTAGRAM -->
-  <section class="fcini__bloque fcini__final">
-    <h2 class="fcini__titulo">Seguime en Instagram</h2>
-    <p>Comparto contenido sobre TDAH, autismo y neurodivergencias en adultos, con información basada en evidencia.</p>
-    <a class="fcini__boton fcini__boton--claro" href="https://www.instagram.com/lic.florenciacruz" target="_blank" rel="noopener">@lic.florenciacruz</a>
   </section>
 
   <!-- WHATSAPP FLOTANTE -->
@@ -485,12 +546,12 @@
   var GUIA_POSTDX_URL = '';
 
   var SERVICIOS = {
-    eval:   { tipo: 'clinico', titulo: 'Evaluación diagnóstica de TDAH y autismo', texto: 'El primer paso es una consulta de orientación de 90 minutos. Ahí vemos juntas/os si conviene avanzar con la evaluación completa.', url: 'https://florenciacruz.com/page/evaluacion-diagnostica', cta: 'Ver cómo es la evaluación' },
-    neuro:  { tipo: 'clinico', titulo: 'Evaluación neurocognitiva', texto: 'Cuando los cambios en la memoria o la atención son recientes, primero conviene evaluar cómo están funcionando. Presencial en Villa Devoto o Avellaneda.', url: 'https://florenciacruz.com/page/evaluacion-neurocognitiva', cta: 'Ver cómo es' },
-    ee:     { tipo: 'clinico', titulo: 'Entrenamiento ejecutivo', texto: 'Herramientas concretas para organizarte, manejar el tiempo y sostener tareas. Aprox. 10 sesiones online.', url: 'https://florenciacruz.com/page/entrenamiento-ejecutivo', cta: 'Ver cómo es' },
-    psico:  { tipo: 'clinico', titulo: 'Psicoterapia', texto: 'Un espacio para trabajar lo emocional: autoexigencia, regulación emocional o lo que se mueve después de un diagnóstico.', url: 'https://florenciacruz.com/page/psicoterapia', cta: 'Ver cómo es' },
+    eval:   { tipo: 'clinico', titulo: 'Evaluación diagnóstica de TDAH y autismo', texto: 'El primer paso es una consulta de orientación de 90 minutos. Ahí vemos juntas/os si conviene avanzar con la evaluación completa.', url: 'https://florenciacruz.com/page/evaluacion-diagnostica', cta: 'Conocé la evaluación' },
+    neuro:  { tipo: 'clinico', titulo: 'Evaluación neurocognitiva', texto: 'Cuando los cambios en la memoria o la atención son recientes, primero conviene evaluar cómo están funcionando. Presencial en CABA y Zona Sur, o adaptada a online si el motivo de consulta lo amerita.', url: 'https://florenciacruz.com/page/evaluacion-neurocognitiva', cta: 'Conocé el servicio' },
+    ee:     { tipo: 'clinico', titulo: 'Entrenamiento ejecutivo', texto: 'Herramientas concretas para organizarte, manejar el tiempo y sostener tareas. Aprox. 10 sesiones online.', url: 'https://florenciacruz.com/page/entrenamiento-ejecutivo', cta: 'Conocé el servicio' },
+    psico:  { tipo: 'clinico', titulo: 'Psicoterapia', texto: 'Un espacio para trabajar lo emocional: autoexigencia, regulación emocional o lo que se mueve después de un diagnóstico.', url: 'https://florenciacruz.com/page/psicoterapia', cta: 'Conocé el servicio' },
     guia:   { tipo: 'recurso', titulo: 'Guía para después del diagnóstico', texto: 'Para empezar a ordenar qué significa el diagnóstico en tu vida.', url: GUIA_POSTDX_URL, cta: 'Ver la guía' },
-    curso:  { tipo: 'recurso', titulo: 'Curso: comprender y regular tus emociones', texto: 'Grabado, a tu ritmo, basado en DBT. Complementa un proceso, no lo reemplaza.', url: 'https://florenciacruz.com/page/curso-comprender-y-regular-tus-emociones', cta: 'Ver el curso' }
+    curso:  { tipo: 'recurso', titulo: 'Curso: comprender y regular tus emociones', texto: 'Grabado y basado en DBT. Complementa un proceso, no lo reemplaza.', url: 'https://florenciacruz.com/page/curso-comprender-y-regular-tus-emociones', cta: 'Ver el curso' }
   };
 
   /* sin: sin diagnóstico o no está segura/o · con: con diagnóstico */
@@ -562,7 +623,7 @@
         var p = document.createElement('p'); p.textContent = s.texto;
         var por = document.createElement('p'); por.className = 'fcini__res-por';
         por.textContent = 'Por: ' + motivos.join(' · ');
-        var a = document.createElement('a'); a.className = 'fcini__enlace';
+        var a = document.createElement('a'); a.className = 'fcini__boton fcini__boton--chico' + (s.tipo === 'recurso' ? '' : ' fcini__boton--verde');
         a.href = s.url; a.textContent = s.cta + ' →';
         el.appendChild(h); el.appendChild(p); el.appendChild(por); el.appendChild(a);
         return el;
@@ -604,7 +665,7 @@
         resClin.innerHTML = '';
         resRec.innerHTML = '';
         resClin.appendChild(grupo('Espacios con el equipo', clinicos, motivosPor));
-        resRec.appendChild(grupo('Para empezar a tu ritmo', recursos, motivosPor));
+        resRec.appendChild(grupo('Recursos para empezar', recursos, motivosPor));
 
         if (clinicos.indexOf('ee') > -1 && clinicos.indexOf('psico') > -1) {
           var c = document.createElement('div');
@@ -640,7 +701,8 @@
         e.preventDefault();
         var nombre = form.nombre.value.trim();
         var msj = form.mensaje.value.trim();
-        var texto = 'Hola Flor, soy ' + nombre + '. Vi tu web.\nMe interesa: ' + form.interes.value + '\nLlegué por: ' + form.origen.value + (msj ? '\n' + msj : '');
+        var email = form.email.value.trim();
+        var texto = 'Hola Flor, soy ' + nombre + '. Vi tu web.\nMi email: ' + email + '\nMe interesa: ' + form.interes.value + '\nLlegué por: ' + form.origen.value + (msj ? '\n' + msj : '');
         var url = waUrl(texto);
         var w = window.open(url, '_blank');
         if (!w) { window.location.href = url; }
