@@ -10,7 +10,8 @@
   --fc-rosa-marca:var(--brand-color,#A64D5E);
   --fc-verde-marca:#779292;
   --fc-celeste:#bbc9c9;
-  --fc-crema:#f4e6e8; /* mismo tono que el pie de Tiendup */
+  --fc-fondo:#faf3f4; /* fondo del tema de Tiendup */
+  --fc-crema:#f4e6e8; /* mismo tono que el pie de Tiendup: cajas internas y pie */
   --fc-topo:#d1c0b8;
   /* Tonos más oscuros de la misma paleta, para texto chico y botones (contraste legible) */
   --fc-rosa:var(--brand-color,#A64D5E);
@@ -26,7 +27,7 @@
 
 /* BLOQUES */
 .fcini .fcini__bloque{padding:3.5rem 1.25rem}
-.fcini .fcini__bloque--crema{background:var(--fc-crema)}
+.fcini .fcini__bloque--crema{background:var(--fc-fondo)}
 .fcini .fcini__interior{max-width:1000px;margin:0 auto}
 .fcini .fcini__etiqueta{margin:0 0 .8rem;color:var(--fc-rosa);font-family:"FC Glacial",sans-serif;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase}
 .fcini h2.fcini__titulo{margin:0 0 1.25rem;color:var(--fc-rosa-marca);font-family:"FC Glacial",sans-serif;font-weight:700;font-size:clamp(1.45rem,2.5vw,2rem);letter-spacing:.04em;line-height:1.2;text-transform:uppercase}
@@ -263,7 +264,7 @@
 /* ===== FONDOS DE BORDE A BORDE =====
    Tiendup pone el código dentro de una caja más angosta que la pantalla.
    Esto extiende el color de cada bloque hasta los bordes sin generar scroll horizontal. */
-.fcini .fcini__bloque--crema{--fb:var(--fc-crema)}
+.fcini .fcini__bloque--crema{--fb:var(--fc-fondo)}
 .fcini .fcini__hero,.fcini .fcini__cierre{--fb:var(--fc-rosa-marca)}
 .fcini .fcini__profesionales{--fb:var(--fc-verde)}
 .fcini .fcini__pie{--fb:var(--fc-crema)}
