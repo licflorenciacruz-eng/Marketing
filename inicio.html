@@ -10,7 +10,7 @@
   --fc-rosa-marca:var(--brand-color,#A64D5E);
   --fc-verde-marca:#779292;
   --fc-celeste:#bbc9c9;
-  --fc-crema:#efe9e6;
+  --fc-crema:#f4eaec; /* tono suave de la misma familia que el fondo del tema (#faf4f5) */
   --fc-topo:#d1c0b8;
   /* Tonos más oscuros de la misma paleta, para texto chico y botones (contraste legible) */
   --fc-rosa:var(--brand-color,#A64D5E);
@@ -175,7 +175,7 @@
 .fcini .fcini__prof-tarjeta .fcini__meta{margin-top:.5rem;color:var(--fc-celeste)!important}
 @media(min-width:640px){.fcini .fcini__rejilla.fcini__rejilla--cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}.fcini .fcini__prof-tarjeta{flex-direction:row;align-items:center;justify-content:space-between;padding:2rem}}
 /* PIE */
-.fcini .fcini__pie{padding:3.5rem 1.25rem 2.5rem;background:var(--fc-crema);color:var(--fc-texto);border-top:1px solid var(--fc-topo)}
+.fcini .fcini__pie{padding:3.5rem 1.25rem 2.5rem;background:var(--fc-crema);color:var(--fc-texto)}
 .fcini .fcini__pie-grilla{display:grid;grid-template-columns:1fr;gap:2.5rem;max-width:1100px;margin:0 auto}
 .fcini a.fcini__pie-ig{display:block;max-width:360px;padding:.55rem .55rem .1rem;border-radius:16px;background:#fff;color:var(--fc-texto);box-shadow:0 10px 26px rgba(119,146,146,.25);transform:rotate(-2deg);transition:transform .3s ease}
 .fcini a.fcini__pie-ig:hover{transform:rotate(0)}
@@ -212,8 +212,8 @@
 .fcini .fcini__hero{position:relative;overflow:hidden}
 .fcini .fcini__hero>*:not(.fcini__blob){position:relative;z-index:1}
 .fcini .fcini__blob{position:absolute;z-index:0;border-radius:50%;pointer-events:none}
-.fcini .fcini__blob--a{top:-90px;left:-70px;width:280px;height:280px;background:rgba(239,233,230,.16);animation:fcini-flota 12s ease-in-out infinite}
-.fcini .fcini__blob--b{right:-80px;bottom:-110px;width:340px;height:340px;background:rgba(187,201,201,.22);animation:fcini-flota-rev 14s ease-in-out infinite}
+.fcini .fcini__blob--a{top:-170px;left:2%;width:280px;height:280px;background:rgba(239,233,230,.16);animation:fcini-flota 12s ease-in-out infinite}
+.fcini .fcini__blob--b{right:2%;bottom:-200px;width:340px;height:340px;background:rgba(187,201,201,.22);animation:fcini-flota-rev 14s ease-in-out infinite}
 @keyframes fcini-flota{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-18px,-26px) rotate(8deg)}}
 @keyframes fcini-flota-rev{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(22px,18px) rotate(-10deg)}}
 
@@ -259,6 +259,15 @@
   .fcini .fcini__oculto{opacity:1!important;transform:none!important}
   .fcini h2.fcini__titulo .fcini__manuscrita{background-size:100% .32em!important}
 }
+
+/* ===== FONDOS DE BORDE A BORDE =====
+   Tiendup pone el código dentro de una caja más angosta que la pantalla.
+   Esto extiende el color de cada bloque hasta los bordes sin generar scroll horizontal. */
+.fcini .fcini__bloque--crema{--fb:var(--fc-crema)}
+.fcini .fcini__hero,.fcini .fcini__cierre{--fb:var(--fc-rosa-marca)}
+.fcini .fcini__profesionales{--fb:var(--fc-verde)}
+.fcini .fcini__pie{--fb:var(--fc-crema)}
+.fcini .fcini__bloque--crema,.fcini .fcini__hero,.fcini .fcini__cierre,.fcini .fcini__profesionales,.fcini .fcini__pie{box-shadow:0 0 0 100vmax var(--fb);clip-path:inset(0 -100vmax)}
 
 .fcini :focus-visible{outline:3px solid var(--fc-rosa);outline-offset:3px}
 
