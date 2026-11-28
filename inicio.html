@@ -272,6 +272,31 @@
 /* Quita el espacio vacío que Tiendup agrega arriba y abajo de la sección de código */
 .uk-section:has(#fcini){padding-top:0!important;padding-bottom:0!important}
 
+/* ===== AJUSTES POR TAMAÑO DE PANTALLA ===== */
+/* Zonas táctiles cómodas (mínimo ~44 px) */
+.fcini a.fcini__enlace{padding:.8rem 0 .35rem}
+.fcini ul.fcini__pie-contacto a{display:inline-block;padding:.55rem 0}
+.fcini .fcini__pie-menus a{padding:.4rem 0}
+/* Botones que no se parten en varias líneas */
+.fcini .fcini__prof-tarjeta .fcini__boton,.fcini .fcini__admision .fcini__boton{white-space:nowrap;flex:0 0 auto}
+.fcini .fcini__pie-ig-pie span:last-child{white-space:nowrap}
+/* Tablet horizontal: los servicios principales en una columna para que no queden angostos */
+@media(min-width:960px) and (max-width:1099px){
+  #fcini-servicios .fcini__rejilla:not(.fcini__rejilla--cuatro){grid-template-columns:1fr}
+}
+/* Celular: el botón de WhatsApp por encima de la barra inferior de Tiendup */
+@media(max-width:959px){
+  .fcini .fcini__flotante{bottom:96px;right:16px}
+}
+/* Celular chico */
+@media(max-width:400px){
+  .fcini h2.fcini__hero-titulo{font-size:1.65rem}
+  .fcini .fcini__hero-etiqueta{padding:5px 12px;font-size:.62rem;letter-spacing:.08em}
+  .fcini .fcini__pie-ig-pie{font-size:.68rem;letter-spacing:.04em}
+  .fcini .fcini__prof-tarjeta .fcini__boton,.fcini .fcini__admision .fcini__boton{white-space:normal;align-self:stretch}
+  .fcini .fcini__hero-botones .fcini__boton{width:100%}
+}
+
 .fcini :focus-visible{outline:3px solid var(--fc-rosa);outline-offset:3px}
 
 @media(min-width:640px){
