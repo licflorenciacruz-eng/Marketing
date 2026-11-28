@@ -170,9 +170,10 @@
 .fcini .fcini__pie-menus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1.5rem;align-content:start}
 .fcini .fcini__pie-menus a{color:#F0EDE8;font-size:.95rem;font-weight:600;transition:color .2s ease}
 .fcini .fcini__pie-menus a:hover{color:var(--fc-celeste)}
-.fcini .fcini__pie-logo{max-width:220px;height:auto;margin-bottom:.5rem}
+.fcini .fcini__pie-logo-caja{display:inline-block;padding:.4rem .9rem;border-radius:16px;background:#F0EDE8}
+.fcini img.fcini__pie-logo{display:block;width:230px;max-width:100%;height:auto}
 .fcini p.fcini__pie-nombre{color:#fff;font-family:"FC Glacial",sans-serif;font-weight:700;font-size:1.35rem;letter-spacing:.03em}
-.fcini p.fcini__pie-rol{margin:.2rem 0 1rem;color:rgba(240,237,232,.8);font-size:.92rem}
+.fcini p.fcini__pie-rol{margin:.9rem 0 1rem;color:rgba(240,237,232,.8);font-size:.92rem}
 .fcini .fcini__pie-mn{display:inline-block;padding:.5rem 1rem;border:1px solid rgba(240,237,232,.4);border-radius:12px;font-family:"FC Glacial",sans-serif;font-weight:700;letter-spacing:.2em}
 .fcini ul.fcini__pie-contacto{display:grid;gap:.7rem;margin:1.4rem 0;padding:0;list-style:none}
 .fcini ul.fcini__pie-contacto li{display:flex;align-items:center;gap:.7rem;font-size:.92rem}
@@ -598,10 +599,8 @@
       </nav>
 
       <div class="fcini__pie-datos">
-        <!-- LOGO: cuando tengas el link de tu logo, reemplazá la línea <p class="fcini__pie-nombre"> por:
-             <img class="fcini__pie-logo" src="LINK-DEL-LOGO" alt="Florencia Cruz · Neuropsicología y Psicoterapia"> -->
-        <p class="fcini__pie-nombre">Lic. Florencia Cruz</p>
-        <p class="fcini__pie-rol">Neuropsicología y Psicoterapia · Adultos</p>
+        <span class="fcini__pie-logo-caja"><img class="fcini__pie-logo" src="https://5v5uhz4w7w.ucarecd.net/8c71dfb5-9754-4961-8329-452da0386f4d/florencia_cruz_ok_1.png" alt="Florencia Cruz · Neuropsicología y Psicoterapia" width="1667" height="834"></span>
+        <p class="fcini__pie-rol">Lic. Florencia Cruz · Adultos</p>
         <span class="fcini__pie-mn">M.N. 68.840</span>
         <ul class="fcini__pie-contacto">
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Lunes a viernes, de 9 a 18 h</span></li>
