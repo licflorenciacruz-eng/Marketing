@@ -189,6 +189,58 @@
 @media(min-width:1024px){.fcini .fcini__pie-grilla{grid-template-columns:1.1fr .8fr 1.1fr;align-items:start}.fcini .fcini__pie-datos{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){.fcini a.fcini__pie-ig{transform:none}}
 
+/* ===== ANIMACIONES ===== */
+.fcini .fcini__hero{position:relative;overflow:hidden}
+.fcini .fcini__hero>*:not(.fcini__blob){position:relative;z-index:1}
+.fcini .fcini__blob{position:absolute;z-index:0;border-radius:50%;pointer-events:none}
+.fcini .fcini__blob--a{top:-90px;left:-70px;width:280px;height:280px;background:rgba(239,233,230,.16);animation:fcini-flota 12s ease-in-out infinite}
+.fcini .fcini__blob--b{right:-80px;bottom:-110px;width:340px;height:340px;background:rgba(187,201,201,.22);animation:fcini-flota-rev 14s ease-in-out infinite}
+@keyframes fcini-flota{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-18px,-26px) rotate(8deg)}}
+@keyframes fcini-flota-rev{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(22px,18px) rotate(-10deg)}}
+
+/* Marcador del título */
+.fcini .fcini__marcador{display:inline;padding:0 .25em;border-radius:3px;color:#2C2826;background-image:linear-gradient(var(--fc-crema),var(--fc-crema));background-repeat:no-repeat;background-size:100% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* Título palabra por palabra (solo si hay JS) */
+.fcini.fcini--anim .fcini__palabra{display:inline-block;opacity:0;transform:translateY(.45em);animation:fcini-sube .55s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i) * 85ms)}
+.fcini.fcini--anim .fcini__marcador{color:#fff;background-size:0% 100%;animation:fcini-marca .6s ease forwards;animation-delay:var(--marca-delay,1s)}
+.fcini.fcini--anim .fcini__hero-texto,.fcini.fcini--anim .fcini__hero-botones,.fcini.fcini--anim .fcini__hero-dato,.fcini.fcini--anim .fcini__hero-foto,.fcini.fcini--anim .fcini__hero-etiqueta{opacity:0;animation:fcini-sube .7s ease forwards}
+.fcini.fcini--anim .fcini__hero-foto{animation-delay:.05s}
+.fcini.fcini--anim .fcini__hero-etiqueta{animation-delay:.2s}
+.fcini.fcini--anim .fcini__hero-texto{animation-delay:var(--resto-delay,1.3s)}
+.fcini.fcini--anim .fcini__hero-botones{animation-delay:calc(var(--resto-delay,1.3s) + .2s)}
+.fcini.fcini--anim .fcini__hero-dato{animation-delay:calc(var(--resto-delay,1.3s) + .4s)}
+@keyframes fcini-sube{from{opacity:0;transform:translateY(.45em)}to{opacity:1;transform:none}}
+@keyframes fcini-marca{to{color:#2C2826;background-size:100% 100%}}
+
+/* Aparición al bajar */
+.fcini .fcini__oculto{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.fcini .fcini__oculto.fcini__visible{opacity:1;transform:none}
+
+/* Subrayado que se dibuja en la parte manuscrita de los títulos */
+.fcini h2.fcini__titulo .fcini__manuscrita{background-image:linear-gradient(rgba(187,201,201,.55),rgba(187,201,201,.55));background-repeat:no-repeat;background-position:0 88%;background-size:0% .32em;transition:background-size .9s cubic-bezier(.2,.7,.2,1) .35s}
+.fcini h2.fcini__titulo.fcini__visible .fcini__manuscrita,.fcini:not(.fcini--anim) h2.fcini__titulo .fcini__manuscrita{background-size:100% .32em}
+.fcini .fcini__hero h2 .fcini__manuscrita,.fcini .fcini__cierre h2 .fcini__manuscrita,.fcini .fcini__profesionales h2 .fcini__manuscrita{background-image:none}
+
+/* Botones con brillo */
+.fcini .fcini__boton{position:relative;overflow:hidden;isolation:isolate}
+.fcini .fcini__boton::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease}
+.fcini .fcini__boton:hover{transform:translateY(-2px) scale(1.03)}
+.fcini .fcini__boton:hover::after{transform:translateX(120%)}
+.fcini .fcini__boton:active{transform:scale(.97)}
+
+/* WhatsApp: 3 pulsos al aparecer */
+.fcini .fcini__flotante--visible{animation:fcini-pulso 2.4s ease-out .3s 3}
+@keyframes fcini-pulso{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+@media(prefers-reduced-motion:reduce){
+  .fcini .fcini__blob,.fcini .fcini__flotante--visible{animation:none!important}
+  .fcini.fcini--anim .fcini__palabra,.fcini.fcini--anim .fcini__marcador,.fcini.fcini--anim .fcini__hero-texto,.fcini.fcini--anim .fcini__hero-botones,.fcini.fcini--anim .fcini__hero-dato,.fcini.fcini--anim .fcini__hero-foto,.fcini.fcini--anim .fcini__hero-etiqueta{opacity:1!important;transform:none!important;animation:none!important;color:inherit}
+  .fcini.fcini--anim .fcini__marcador{color:#2C2826!important;background-size:100% 100%!important}
+  .fcini .fcini__oculto{opacity:1!important;transform:none!important}
+  .fcini h2.fcini__titulo .fcini__manuscrita{background-size:100% .32em!important}
+}
+
 .fcini :focus-visible{outline:3px solid var(--fc-rosa);outline-offset:3px}
 
 @media(min-width:640px){
@@ -212,8 +264,10 @@
   <section class="fcini__bloque fcini__hero">
     <img class="fcini__hero-foto" src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="Lic. Florencia Cruz">
     <div class="fcini__hero-etiqueta">Lic. Florencia Cruz · Neuropsicología clínica · MN 68840</div>
-    <h2 class="fcini__hero-titulo">
-      Evaluación diagnóstica de TDAH y autismo
+    <span class="fcini__blob fcini__blob--a" aria-hidden="true"></span>
+    <span class="fcini__blob fcini__blob--b" aria-hidden="true"></span>
+    <h2 class="fcini__hero-titulo" data-fcini-palabras>
+      Evaluación diagnóstica de <span class="fcini__marcador">TDAH y autismo</span>
       <span class="fcini__manuscrita">en adultos</span>
     </h2>
     <p class="fcini__hero-texto">
@@ -808,6 +862,60 @@
       }
       window.addEventListener('scroll', revisarFlotante, { passive: true });
       revisarFlotante();
+
+      /* ===== ANIMACIONES ===== */
+      var reducir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reducir && 'IntersectionObserver' in window) {
+        /* Título de la portada, palabra por palabra */
+        var titulo = root.querySelector('[data-fcini-palabras]');
+        var n = 0;
+        function partir(nodo) {
+          Array.prototype.slice.call(nodo.childNodes).forEach(function (h) {
+            if (h.nodeType === 3) {
+              var frag = document.createDocumentFragment();
+              h.textContent.split(/(\s+)/).forEach(function (w) {
+                if (!w) { return; }
+                if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(' ')); return; }
+                var sp = document.createElement('span');
+                sp.className = 'fcini__palabra';
+                sp.style.setProperty('--i', n++);
+                sp.textContent = w;
+                frag.appendChild(sp);
+              });
+              h.parentNode.replaceChild(frag, h);
+            } else if (h.nodeType === 1 && h.classList.contains('fcini__manuscrita')) {
+              h.classList.add('fcini__palabra');
+              h.style.setProperty('--i', n++);
+            } else if (h.nodeType === 1) {
+              partir(h);
+            }
+          });
+        }
+        if (titulo) {
+          partir(titulo);
+          var fin = n * 85 + 450;
+          root.style.setProperty('--marca-delay', (fin - 250) + 'ms');
+          root.style.setProperty('--resto-delay', (fin + 250) + 'ms');
+        }
+        root.classList.add('fcini--anim');
+
+        /* Aparición al bajar */
+        var aRevelar = root.querySelectorAll('h2.fcini__titulo, .fcini__intro, .fcini__selector, .fcini__servicio, .fcini__persona, .fcini__resena, details.fcini__msj, .fcini__form, .fcini__prof-tarjeta, .fcini__aviso, .fcini__pildoras, .fcini__lema, .fcini__pie-grilla > *');
+        var obs = new IntersectionObserver(function (entradas) {
+          entradas.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('fcini__visible'); obs.unobserve(e.target); }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        Array.prototype.forEach.call(aRevelar, function (el) {
+          if (el.closest('.fcini__hero') || el.closest('.fcini__cierre')) { return; }
+          var hermanos = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0;
+          if (/servicio|persona|resena|msj|pie-grilla/.test(el.className + ' ' + (el.parentNode.className || ''))) {
+            el.style.setProperty('--d', (Math.min(hermanos, 5) * 0.09) + 's');
+          }
+          el.classList.add('fcini__oculto');
+          obs.observe(el);
+        });
+      }
     } catch (error) {}
   }
 
