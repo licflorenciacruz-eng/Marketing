@@ -134,6 +134,15 @@
 .fcini .fcini__flotante--visible{opacity:1;pointer-events:auto;transform:none}
 
 /* AJUSTES v2 */
+.fcini .fcini__admision{display:flex;flex-direction:column;gap:1.25rem;margin-top:1.5rem;padding:1.5rem 1.25rem;border:2px solid var(--fc-verde-marca);border-radius:20px;background:#fff}
+.fcini .fcini__admision h3{margin:0 0 .5rem;color:var(--fc-texto);font-family:"FC Glacial",sans-serif;font-weight:700;font-size:1rem;letter-spacing:.04em;text-transform:uppercase}
+.fcini .fcini__admision p{color:var(--fc-texto);font-size:.9rem}
+.fcini .fcini__admision .fcini__etiqueta{margin-bottom:.4rem;color:var(--fc-rosa)}
+.fcini p.fcini__admision-dato{display:inline-block;margin-top:.8rem;padding:.4rem .9rem;border-radius:10px;background:var(--fc-crema);font-size:.86rem}
+.fcini p.fcini__admision-dato strong{font-family:"FC Glacial",sans-serif;color:var(--fc-verde)}
+.fcini .fcini__admision .fcini__boton{align-self:flex-start;flex:0 0 auto}
+.fcini .fcini__burbuja-r .fcini__boton{color:#fff;border-bottom:0}
+@media(min-width:760px){.fcini .fcini__admision{flex-direction:row;align-items:center;justify-content:space-between;gap:2rem;padding:2rem}.fcini .fcini__admision .fcini__boton{align-self:center}}
 .fcini p.fcini__precio{flex:0 0 auto;margin-top:.2rem;padding:.6rem .8rem;border-radius:10px;background:var(--fc-crema);color:var(--fc-texto);font-size:.82rem;line-height:1.5}
 .fcini p.fcini__precio strong{font-family:"FC Glacial",sans-serif;font-weight:700;color:var(--fc-verde)}
 .fcini p.fcini__nota-precios{margin-top:1rem;color:var(--fc-gris);font-size:.82rem}
@@ -344,6 +353,16 @@
           </div>
         </div>
       </div>
+
+      <div class="fcini__admision" id="fcini-admision">
+        <div>
+          <p class="fcini__etiqueta">¿Todavía no sabés cuál es para vos?</p>
+          <h3>Entrevista de admisión y orientación</h3>
+          <p>Si no sabés qué servicio es el más adecuado para vos, podemos comenzar con una entrevista de admisión y orientación. En este espacio revisamos tu caso y definimos si corresponde realizar una evaluación neurocognitiva, una evaluación de TDAH u otro tipo de acompañamiento.</p>
+          <p class="fcini__admision-dato"><strong>$60.000</strong> · Virtual</p>
+        </div>
+        <a class="fcini__boton fcini__boton--verde" data-fcini-wa="Hola Flor, vi tu web y quiero pedir una entrevista de admisión y orientación." href="https://wa.me/5491123902485" target="_blank" rel="noopener">Pedir entrevista de admisión</a>
+      </div>
     </div>
   </section>
 
@@ -500,7 +519,7 @@
           <summary><span class="fcini__burbuja-p">¿Necesito un diagnóstico o una derivación para consultar?</span></summary>
           <div class="fcini__respuesta">
             <img src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="">
-            <div class="fcini__burbuja-r">No, no es necesario. Empezamos con una entrevista de admisión en la que te conocemos y te orientamos sobre el servicio que mejor se adapta a vos, o te indicamos una derivación si hace falta.</div>
+            <div class="fcini__burbuja-r">No, no es necesario. Empezamos con una entrevista de admisión en la que te conocemos y te orientamos sobre el servicio que mejor se adapta a vos, o te indicamos una derivación si hace falta. Es virtual y tiene un valor de $60.000.<br><a class="fcini__boton fcini__boton--verde fcini__boton--chico" data-fcini-wa="Hola Flor, vi tu web y quiero pedir una entrevista de admisión y orientación." href="https://wa.me/5491123902485" target="_blank" rel="noopener">Pedir entrevista de admisión</a></div>
           </div>
         </details>
 
@@ -565,7 +584,7 @@
             <option>Estimulación cognitiva</option>
             <option>Curso de regulación emocional</option>
             <option>Supervisión para profesionales</option>
-            <option>No sé, quiero que me orienten</option>
+            <option>Entrevista de admisión y orientación</option>
           </select>
         </div>
         <div>
@@ -898,7 +917,7 @@
         root.classList.add('fcini--anim');
 
         /* Aparición al bajar */
-        var aRevelar = root.querySelectorAll('h2.fcini__titulo, .fcini__intro, .fcini__selector, .fcini__servicio, .fcini__persona, .fcini__resena, details.fcini__msj, .fcini__form, .fcini__prof-tarjeta, .fcini__aviso, .fcini__pildoras, .fcini__lema, .fcini__pie-grilla > *');
+        var aRevelar = root.querySelectorAll('h2.fcini__titulo, .fcini__intro, .fcini__selector, .fcini__servicio, .fcini__persona, .fcini__resena, details.fcini__msj, .fcini__form, .fcini__prof-tarjeta, .fcini__admision, .fcini__aviso, .fcini__pildoras, .fcini__lema, .fcini__pie-grilla > *');
         var obs = new IntersectionObserver(function (entradas) {
           entradas.forEach(function (e) {
             if (e.isIntersecting) { e.target.classList.add('fcini__visible'); obs.unobserve(e.target); }
