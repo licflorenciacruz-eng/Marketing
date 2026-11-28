@@ -269,6 +269,9 @@
 .fcini .fcini__pie{--fb:var(--fc-crema)}
 .fcini .fcini__bloque--crema,.fcini .fcini__hero,.fcini .fcini__cierre,.fcini .fcini__profesionales,.fcini .fcini__pie{box-shadow:0 0 0 100vmax var(--fb);clip-path:inset(0 -100vmax)}
 
+/* Quita el espacio vacío que Tiendup agrega arriba y abajo de la sección de código */
+.uk-section:has(#fcini){padding-top:0!important;padding-bottom:0!important}
+
 .fcini :focus-visible{outline:3px solid var(--fc-rosa);outline-offset:3px}
 
 @media(min-width:640px){
@@ -744,6 +747,10 @@
       var root = document.getElementById('fcini');
       if (!root || root.dataset.fciniInit) { return; }
       root.dataset.fciniInit = '1';
+
+      /* Quita el espacio vacío de Tiendup arriba y abajo (respaldo para navegadores sin :has) */
+      var seccion = root.closest('.uk-section');
+      if (seccion) { seccion.style.paddingTop = '0'; seccion.style.paddingBottom = '0'; }
 
       /* Links de WhatsApp con mensaje prearmado */
       Array.prototype.forEach.call(root.querySelectorAll('[data-fcini-wa]'), function (a) {
