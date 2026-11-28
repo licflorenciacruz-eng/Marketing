@@ -209,11 +209,11 @@
 @keyframes fcini-flota-rev{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(22px,18px) rotate(-10deg)}}
 
 /* Marcador del título */
-.fcini .fcini__marcador{display:inline;padding:0 .25em;border-radius:3px;color:#2C2826;background-image:linear-gradient(var(--fc-crema),var(--fc-crema));background-repeat:no-repeat;background-size:100% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.fcini .fcini__marcador{display:inline;padding:0 .08em;color:#fff;background-image:linear-gradient(rgba(239,233,230,.45),rgba(239,233,230,.45));background-repeat:no-repeat;background-position:0 88%;background-size:100% .3em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* Título palabra por palabra (solo si hay JS) */
 .fcini.fcini--anim .fcini__palabra{display:inline-block;opacity:0;transform:translateY(.45em);animation:fcini-sube .55s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i) * 85ms)}
-.fcini.fcini--anim .fcini__marcador{color:#fff;background-size:0% 100%;animation:fcini-marca .6s ease forwards;animation-delay:var(--marca-delay,1s)}
+.fcini.fcini--anim .fcini__marcador{background-size:0% .3em;animation:fcini-marca .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--marca-delay,1s)}
 .fcini.fcini--anim .fcini__hero-texto,.fcini.fcini--anim .fcini__hero-botones,.fcini.fcini--anim .fcini__hero-dato,.fcini.fcini--anim .fcini__hero-foto,.fcini.fcini--anim .fcini__hero-etiqueta{opacity:0;animation:fcini-sube .7s ease forwards}
 .fcini.fcini--anim .fcini__hero-foto{animation-delay:.05s}
 .fcini.fcini--anim .fcini__hero-etiqueta{animation-delay:.2s}
@@ -221,7 +221,7 @@
 .fcini.fcini--anim .fcini__hero-botones{animation-delay:calc(var(--resto-delay,1.3s) + .2s)}
 .fcini.fcini--anim .fcini__hero-dato{animation-delay:calc(var(--resto-delay,1.3s) + .4s)}
 @keyframes fcini-sube{from{opacity:0;transform:translateY(.45em)}to{opacity:1;transform:none}}
-@keyframes fcini-marca{to{color:#2C2826;background-size:100% 100%}}
+@keyframes fcini-marca{to{background-size:100% .3em}}
 
 /* Aparición al bajar */
 .fcini .fcini__oculto{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
@@ -246,7 +246,7 @@
 @media(prefers-reduced-motion:reduce){
   .fcini .fcini__blob,.fcini .fcini__flotante--visible{animation:none!important}
   .fcini.fcini--anim .fcini__palabra,.fcini.fcini--anim .fcini__marcador,.fcini.fcini--anim .fcini__hero-texto,.fcini.fcini--anim .fcini__hero-botones,.fcini.fcini--anim .fcini__hero-dato,.fcini.fcini--anim .fcini__hero-foto,.fcini.fcini--anim .fcini__hero-etiqueta{opacity:1!important;transform:none!important;animation:none!important;color:inherit}
-  .fcini.fcini--anim .fcini__marcador{color:#2C2826!important;background-size:100% 100%!important}
+  .fcini.fcini--anim .fcini__marcador{background-size:100% .3em!important}
   .fcini .fcini__oculto{opacity:1!important;transform:none!important}
   .fcini h2.fcini__titulo .fcini__manuscrita{background-size:100% .32em!important}
 }
@@ -287,7 +287,7 @@
       <a class="fcini__boton fcini__boton--claro" href="https://calendar.app.google/KbiSYzw86WjXakGR8">Reservar consulta de orientación diagnóstica</a>
       <a class="fcini__boton fcini__boton--fantasma" href="#fcini-selector">No sé qué necesito</a>
     </div>
-    <p class="fcini__hero-dato">Solo adultos (desde 18 años) · Online para todo el país · Evaluación presencial en CABA y Zona Sur</p>
+    <p class="fcini__hero-dato">Online · Evaluación presencial en CABA y Zona Sur</p>
   </section>
 
   <!-- 2. SOBRE MÍ (CORTO) -->
@@ -358,25 +358,22 @@
           <h3>Evaluación diagnóstica de TDAH y autismo</h3>
           <p>Para entender si lo que te pasa puede estar relacionado con TDAH, autismo u otras condiciones. Empieza con una consulta de orientación y termina con informe y devolución.</p>
           <p class="fcini__meta">5 a 6 encuentros · aprox. un mes y medio · online o presencial</p>
-          <p class="fcini__precio">Consulta de orientación: <strong>$90.000</strong><br>Proceso completo: <strong>$540.000</strong> en total</p>
           <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/evaluacion-diagnostica">Conocé la evaluación →</a>
         </article>
         <article class="fcini__servicio">
           <h3>Entrenamiento ejecutivo</h3>
-          <p>Herramientas concretas para organizarte, planificar, manejar el tiempo y empezar y terminar tareas. No es psicoterapia: es un espacio práctico, con objetivos.</p>
+          <p>Herramientas concretas para organizarte, planificar, manejar el tiempo y empezar y terminar tareas. No es psicoterapia: es un espacio práctico, con objetivos individualizados.</p>
           <p class="fcini__meta">Aprox. 10 sesiones · online · con o sin diagnóstico</p>
-          <p class="fcini__precio">Sesión: <strong>$55.000</strong> · Pack completo: <strong>$495.000</strong></p>
           <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/entrenamiento-ejecutivo">Conocé el entrenamiento →</a>
         </article>
         <article class="fcini__servicio">
           <h3>Psicoterapia</h3>
           <p>Un espacio para trabajar lo emocional: ansiedad, regulación emocional, autoexigencia o lo que se mueve después de un diagnóstico.</p>
           <p class="fcini__meta">TCC · DBT · ACT · online</p>
-          <p class="fcini__precio">Sesión: <strong>$55.000</strong> · Pack de 4: <strong>$212.000</strong></p>
           <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/psicoterapia">Conocé la psicoterapia →</a>
         </article>
       </div>
-      <p class="fcini__nota-precios">Atención particular. Emitimos factura para que pidas el reintegro a tu obra social o prepaga. Los detalles y formas de pago están en la página de cada servicio.</p>
+      <p class="fcini__nota-precios">Atención particular. Emitimos factura para que pidas el reintegro a tu obra social o prepaga.</p>
 
       <p class="fcini__res-grupo fcini__subgrupo">Otros servicios y recursos</p>
       <div class="fcini__rejilla fcini__rejilla--cuatro">
@@ -384,8 +381,6 @@
           <h3>Evaluación neurocognitiva</h3>
           <p>Para evaluar memoria, atención, funciones ejecutivas o CI (también para CUD y licencia de conducir), con informe neuropsicológico.</p>
           <p class="fcini__meta">Presencial en CABA y Zona Sur · online si el motivo lo amerita</p>
-          <p class="fcini__precio">Desde <strong>$180.000</strong>, con informe</p>
-          <p class="fcini__meta">No hace falta orden médica. Si la tenés, sumala.</p>
           <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/evaluacion-neurocognitiva">Conocé la evaluación →</a>
         </article>
         <article class="fcini__servicio">
@@ -398,13 +393,11 @@
           <h3>Curso: comprender y regular tus emociones</h3>
           <p>Curso grabado con herramientas de la Terapia Dialéctico-Conductual (DBT). Complementa un proceso, no lo reemplaza.</p>
           <p class="fcini__meta">5 módulos en video · 4 herramientas prácticas</p>
-          <p class="fcini__precio"><strong>$35.000</strong> · pago único</p>
           <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/page/curso-comprender-y-regular-tus-emociones">Conocé el curso →</a>
         </article>
         <article class="fcini__servicio">
           <h3>Guías y recursos descargables</h3>
           <p>Material psicoeducativo escrito desde la práctica clínica, para entender mejor lo que te pasa o acompañar a alguien cercano.</p>
-          <p class="fcini__meta">Guías y recursos para descargar</p>
           <a class="fcini__boton fcini__boton--verde" href="https://florenciacruz.com/c/descargables">Ver las guías →</a>
         </article>
       </div>
@@ -494,14 +487,6 @@
       <h2 class="fcini__titulo">Antes de <span class="fcini__manuscrita">escribirme</span></h2>
       <p class="fcini__intro">Tocá una pregunta para ver la respuesta.</p>
       <div class="fcini__chat">
-
-        <details class="fcini__msj">
-          <summary><span class="fcini__burbuja-p">¿Cuánto cuesta?</span></summary>
-          <div class="fcini__respuesta">
-            <img src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="">
-            <div class="fcini__burbuja-r">La evaluación diagnóstica empieza con una consulta de orientación de 90 minutos ($90.000). Si se recomienda avanzar, la evaluación completa es de $450.000 en un pago (o 2 pagos de $250.000): en total, $540.000. El entrenamiento ejecutivo y la psicoterapia son de $55.000 por sesión, con packs a valor preferencial. Tenés el detalle en cada página: <a href="https://florenciacruz.com/page/evaluacion-diagnostica">evaluación</a>, <a href="https://florenciacruz.com/page/entrenamiento-ejecutivo">entrenamiento ejecutivo</a> y <a href="https://florenciacruz.com/page/psicoterapia">psicoterapia</a>.</div>
-          </div>
-        </details>
 
         <details class="fcini__msj">
           <summary><span class="fcini__burbuja-p">¿Qué diferencia hay entre la evaluación diagnóstica y la neurocognitiva?</span></summary>
