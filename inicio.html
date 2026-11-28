@@ -191,6 +191,13 @@
 @media(min-width:640px){.fcini .fcini__pie{padding:4.5rem 2rem 3rem}.fcini .fcini__pie-grilla{grid-template-columns:repeat(2,minmax(0,1fr))}.fcini .fcini__pie-datos{grid-column:1/-1}}
 @media(min-width:1024px){.fcini .fcini__pie-grilla{grid-template-columns:1.1fr .8fr 1.1fr;align-items:start}.fcini .fcini__pie-datos{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){.fcini a.fcini__pie-ig{transform:none}}
+.fcini .fcini__pie-ig-pantalla{align-items:center}
+.fcini .fcini__pie-ig-stats{display:flex;flex-wrap:wrap;gap:.2rem .8rem;margin-top:.3rem;color:rgba(255,255,255,.85);font-size:.7rem}
+.fcini .fcini__pie-ig-stats b{color:#fff}
+.fcini .fcini__pie-ig-bio{display:block;margin:-.3rem 0 0;padding:.1rem .9rem .8rem;border-radius:0 0 11px 11px;background:#2C2826;color:rgba(255,255,255,.92);font-size:.74rem;line-height:1.55}
+.fcini .fcini__pie-ig-bio b{color:#fff}
+.fcini .fcini__pie-ig-bio i{color:rgba(255,255,255,.55);font-style:normal}
+.fcini .fcini__pie-ig-pantalla{border-radius:11px 11px 0 0}
 
 /* ===== ANIMACIONES ===== */
 .fcini .fcini__hero{position:relative;overflow:hidden}
@@ -330,7 +337,7 @@
           <div data-fcini-res-recursos></div>
           <div class="fcini__seguridad" data-fcini-seguridad hidden>
             <strong>Si sentís que no podés sostenerte o pensás en hacerte daño, no esperes.</strong><br>
-            Llamá al <strong>135</strong> (línea gratuita, CABA y GBA) o al <strong>0800 345 1435</strong> (todo el país), o acercate a la guardia más cercana.
+            Acercate a la guardia más cercana.
           </div>
           <div class="fcini__res-acciones">
             <a class="fcini__boton fcini__boton--verde" data-fcini-wa-res href="https://wa.me/5491123902485" target="_blank" rel="noopener">Consultar por WhatsApp</a>
@@ -647,10 +654,16 @@
       <a class="fcini__pie-ig" href="https://www.instagram.com/lic.florenciacruz" target="_blank" rel="noopener" aria-label="Ver perfil de Instagram @lic.florenciacruz">
         <span class="fcini__pie-ig-pantalla">
           <img src="https://5v5uhz4w7w.ucarecd.net/84cef0f2-f408-4e3e-be3c-dc07c0e1b684/1e020faca.png" alt="">
-          <span>
+          <span class="fcini__pie-ig-datos">
             <strong>lic.florenciacruz</strong>
-            <small>Lic. Florencia Cruz | Neuropsicología y Psicoterapia</small>
+            <span class="fcini__pie-ig-stats"><span><b>195</b> publicaciones</span><span><b>3.923</b> seguidores</span><span><b>855</b> seguidos</span></span>
           </span>
+        </span>
+        <span class="fcini__pie-ig-bio">
+          <b>Neuropsicóloga | TDAH y autismo en adultos</b> <i>ella</i><br>
+          👩🏻‍💻 Soy Flor &amp; Equipo de profesionales especialistas en neurodivergencias<br>
+          📋 Evaluaciones • Psicoterapia • Supervisiones<br>
+          👇🏼 Turnos, cursos y talleres
         </span>
         <span class="fcini__pie-ig-pie"><span>@lic.florenciacruz</span><span>Ver perfil <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></span></span>
       </a>
